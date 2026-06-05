@@ -1,0 +1,32 @@
+Jackson McClean
+IS 303 - A06
+Retail Sales Analysis Summary
+
+=== Dataset Description ===
+The dataset is retail_sales.csv, containing 55 rows of transaction data from
+a retail food business. After cleaning (dropping 3 rows with missing quantities),
+52 rows were used in the analysis. Columns include: date, store, product,
+category, quantity, and unit_price. Data spans January through June 2026 across
+three store locations: Mall, Airport, and Downtown.
+
+=== Key Findings ===
+1. Bowls was the top-performing category with $1,147.14 in total revenue,
+   more than double the lowest category, Bakery, which earned $314.55.
+   This suggests the business should prioritize bowl offerings in its menu.
+
+2. Granola Cup was the single best-selling product at $706.60 in revenue,
+   followed by Acai Bowl at $467.51. These two products alone account for
+   roughly 43% of total revenue ($2,825.08).
+
+3. March was the strongest month with $846.83 in revenue, while June was
+   the weakest at $290.07. The drop from March onward may indicate seasonal
+   trends worth investigating further.
+
+=== Limitations ===
+The dataset only covers six months (January to June 2026), so it is not
+possible to identify full-year seasonal patterns or compare year-over-year
+performance. Additionally, the data does not include customer demographics
+or store-level breakdowns by revenue, which would help identify whether
+certain locations drive disproportionate sales. A larger dataset with at
+least 12 months of data across all store locations would allow for more
+reliable conclusions.
